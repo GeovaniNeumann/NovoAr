@@ -25,7 +25,7 @@ export const POSTS: Post[] = [
       'O gás não "acaba" como combustível. Se o ar parou de gelar por falta de gás, existe um vazamento. Veja como identificar e como a recarga correta é feita.',
     category: 'Manutenção',
     readMin: 4,
-    image: '/images/troca-de-gas.jpg',
+    image: '/images/troca-de-gas.webp',
     imageAlt: 'Manômetros azul e vermelho conectados ao sistema de ar condicionado de um carro',
     quote: 'Olá! Li o artigo sobre recarga de gás e quero um orçamento para o meu veículo.',
     content: [
@@ -74,7 +74,7 @@ export const POSTS: Post[] = [
       'O cheiro de mofo ao ligar o ar tem causa conhecida: umidade dentro do sistema. Entenda como evitar e quando fazer a limpeza.',
     category: 'Higiene do ar',
     readMin: 3,
-    image: '/images/recicladora.jpg',
+    image: '/images/recicladora.webp',
     imageAlt: 'Técnico trabalhando no ar condicionado de um carro com o capô aberto',
     quote: 'Olá! Li o artigo sobre higienização e quero um orçamento para o meu veículo.',
     content: [
@@ -120,7 +120,7 @@ export const POSTS: Post[] = [
       'Ele fica escondido, mas decide a qualidade do ar que você respira e a força do ventilador. Saiba os sinais de que o filtro está saturado.',
     category: 'Manutenção',
     readMin: 3,
-    image: '/images/filtro-cabine.jpg',
+    image: '/images/filtro-cabine.webp',
     imageAlt: 'Mão retirando o filtro de cabine de trás do porta-luvas',
     quote: 'Olá! Li o artigo sobre filtro de cabine e quero um orçamento de troca.',
     content: [
@@ -163,7 +163,7 @@ export const POSTS: Post[] = [
       'Ar morno, ruídos, água no tapete e cheiro estranho. Veja o que cada sinal pode indicar e o que é verificado numa revisão.',
     category: 'Manutenção',
     readMin: 4,
-    image: '/images/manutencao-ac.jpg',
+    image: '/images/manutencao-ac.webp',
     imageAlt: 'Mãos de um técnico ajustando os manômetros do ar condicionado sob o capô',
     quote: 'Olá! Li o artigo sobre manutenção e quero agendar uma revisão do ar condicionado.',
     content: [
@@ -208,7 +208,7 @@ export const POSTS: Post[] = [
       'Os gases refrigerantes agravam o efeito estufa. Entenda por que a recuperação do gás com máquina recicladora importa.',
     category: 'Meio ambiente',
     readMin: 3,
-    image: '/images/meio-ambiente.jpg',
+    image: '/images/meio-ambiente.webp',
     imageAlt: 'Copas de árvores vistas de baixo para cima',
     quote: 'Olá! Li o artigo sobre meio ambiente e quero um orçamento de manutenção do ar condicionado.',
     content: [

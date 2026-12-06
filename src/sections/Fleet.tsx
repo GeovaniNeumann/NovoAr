@@ -6,7 +6,7 @@ export default function Fleet() {
     <section className="bg-frost">
       {/* imagem de ponta a ponta, sem texto sobreposto */}
       <img
-        src="/images/onibus.jpg"
+        src="/images/onibus.webp"
         alt="Ônibus rodoviário de dois andares em estrada"
         loading="lazy"
         className="h-[52vw] max-h-[560px] min-h-[240px] w-full object-cover object-[35%_center]"

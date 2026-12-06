@@ -7,7 +7,7 @@ export default function MobileWorkshop() {
       <div className="container-x grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
         <div className="lg:order-2 lg:col-span-7">
           <img
-            src="/images/van.jpg"
+            src="/images/van.webp"
             alt="Van da oficina móvel estacionada em área aberta"
             loading="lazy"
             className="aspect-[16/10] w-full rounded-md object-cover"

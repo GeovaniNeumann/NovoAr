@@ -53,11 +53,11 @@ export default function Hero() {
       {/* foto inteira, sem filtro e sem texto por cima */}
       <div className="container-x">
         <picture>
-          {/* a partir de 640px (tablet e desktop): a foto horizontal de antes */}
-          <source media="(min-width: 640px)" srcSet="/images/recicladora.jpg" />
-          {/* abaixo de 640px (celular): a foto vertical */}
+          {/* a partir de 640px (tablet e desktop): foto horizontal */}
+          <source media="(min-width: 640px)" srcSet="/images/recicladora.webp" type="image/webp" />
+          {/* abaixo de 640px (celular): foto vertical */}
           <img
-            src="/images/hero-mobile.jpg"
+            src="/images/hero-mobile.webp"
             alt="Técnico da NovoAr trabalhando sob o capô de um carro na oficina"
             fetchPriority="high"
             className="aspect-[1080/1740] w-full rounded-t-md object-cover object-top sm:aspect-[2.4/1] sm:object-[64%_center]"

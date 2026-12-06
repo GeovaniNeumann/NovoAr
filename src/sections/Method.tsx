@@ -11,7 +11,7 @@ export default function Method() {
       <div className="container-x grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-7">
           <img
-            src="/images/manutencao-ac.jpg"
+            src="/images/manutencao-ac.webp"
             alt="Carro em movimento numa estrada ao entardecer"
             loading="lazy"
             className="aspect-[16/10] w-full rounded-md object-cover"

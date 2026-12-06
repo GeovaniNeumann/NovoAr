@@ -32,7 +32,7 @@ export default function About() {
 
         <div className="lg:col-span-6">
           <img
-            src="/images/fachada.jpg"
+            src="/images/fachada.webp"
             alt="Projeto da fachada da oficina NovoAr com o letreiro iluminado"
             loading="lazy"
             className="aspect-[4/3] w-full rounded-md bg-navy-900 object-cover"

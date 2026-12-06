@@ -28,7 +28,7 @@ export default function Header() {
       <header className="sticky top-0 z-40 bg-navy">
         <div className="container-x flex h-[68px] items-center justify-between gap-6">
           <Link to="/" aria-label="NovoAr, página inicial" className="shrink-0">
-            <img src="/images/logo.png" alt="NovoAr Ar Condicionado" width={270} height={83} className="h-10 w-auto" />
+            <img src="/images/logo.webp" alt="NovoAr Ar Condicionado" width={270} height={83} className="h-10 w-auto" />
           </Link>
 
           <nav className="hidden items-center gap-8 lg:flex" aria-label="Principal">
@@ -89,20 +89,20 @@ export default function Header() {
         >
           {/* logo como fundo do menu */}
           <img
-            src="/images/logo.png"
+            src="/images/logo.webp"
             alt=""
             aria-hidden
             className="pointer-events-none absolute bottom-24 left-1/2 w-[135%] max-w-none -translate-x-1/2 opacity-[.13]"
           />
           <img
-            src="/images/logo.png"
+            src="/images/logo.webp"
             alt=""
             aria-hidden
             className="pointer-events-none absolute -right-1/3 top-28 w-[120%] max-w-none rotate-90 opacity-[.06]"
           />
 
           <div className="relative flex h-[68px] shrink-0 items-center justify-between px-6">
-            <img src="/images/logo.png" alt="NovoAr" className="h-9 w-auto" />
+            <img src="/images/logo.webp" alt="NovoAr" className="h-9 w-auto" />
             <button
               type="button"
               onClick={() => setOpen(false)}

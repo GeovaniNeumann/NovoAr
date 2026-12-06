@@ -19,7 +19,7 @@ export default function Footer() {
     <footer className="bg-navy pb-24 pt-16 text-white/80 md:pb-12">
       <div className="container-x">
         <div className="flex flex-col gap-8 border-b border-white/15 pb-12 md:flex-row md:items-end md:justify-between">
-          <img src="/images/logo.png" alt="NovoAr Ar Condicionado" className="h-14 w-auto self-start" />
+          <img src="/images/logo.webp" alt="NovoAr Ar Condicionado" className="h-14 w-auto self-start" />
           <div>
             <p className="text-sm text-white/60">Ligue para a oficina</p>
             <a

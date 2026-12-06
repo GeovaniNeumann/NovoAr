@@ -16,7 +16,7 @@ const SERVICES: Service[] = [
   {
     title: 'Manutenção e revisão',
     text: 'Diagnóstico do sistema, teste de vazamento e reparo de mangueiras, conexões e componentes, para o ar voltar a gelar de verdade.',
-    image: '/images/manutencao-ac.jpg',
+    image: '/images/manutencao-ac.webp',
     alt: 'Técnico ajustando manômetros do ar condicionado',
     slug: 'manutencao',
     quote: 'Olá! Quero um orçamento de manutenção e revisão do ar condicionado.',
@@ -24,7 +24,7 @@ const SERVICES: Service[] = [
   {
     title: 'Recarga e troca de gás',
     text: 'Recuperação do gás na máquina recicladora, vácuo, teste de vazamento e carga na quantidade exata do seu veículo.',
-    image: '/images/troca-de-gas.jpg',
+    image: '/images/troca-de-gas.webp',
     alt: 'Manômetros e mangueiras do ar condicionado',
     slug: 'troca-de-gas',
     quote: 'Olá! Quero um orçamento de recarga e troca de gás do ar condicionado.',
@@ -32,7 +32,7 @@ const SERVICES: Service[] = [
   {
     title: 'Filtro de cabine',
     text: 'Troca do filtro que retém poeira e pólen. Devolve o fluxo de ar e tira o cheiro de ambiente fechado.',
-    image: '/images/filtro-cabine.jpg',
+    image: '/images/filtro-cabine.webp',
     alt: 'Filtro de cabine sendo retirado do porta-luvas',
     slug: 'filtro-de-cabine',
     quote: 'Olá! Quero um orçamento de troca do filtro de cabine.',
@@ -40,7 +40,7 @@ const SERVICES: Service[] = [
   {
     title: 'Higienização',
     text: 'Limpeza do evaporador e dos dutos para eliminar fungos, bactérias e o cheiro de mofo ao ligar o ar.',
-    image: '/images/manutencao-ac.jpg',
+    image: '/images/manutencao-ac.webp',
     alt: 'Técnico trabalhando sob o capô de um carro',
     slug: 'higienizacao',
     quote: 'Olá! Quero um orçamento de higienização do ar condicionado.',
@@ -123,7 +123,7 @@ export default function Services() {
               <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-frost">
                 {SERVICES.map((s, i) => (
                   <img
-                    key={s.image + s.title}
+                    key={s.title}
                     src={s.image}
                     alt={s.alt}
                     loading="lazy"
