@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+  body {
+    @apply bg-white font-sans text-[17px] leading-relaxed text-navy antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display font-extrabold leading-[.95] tracking-tight;
+  }
+  :focus-visible {
+    outline: 3px solid #3fa0e8;
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2.5 rounded-lg px-6 py-3.5 text-[15px] font-semibold transition-colors duration-200;
+  }
+  .btn-wpp {
+    @apply btn bg-wpp text-navy hover:bg-[#5be68f];
+  }
+  .btn-navy {
+    @apply btn bg-navy text-white hover:bg-navy-700;
+  }
+  .btn-line {
+    @apply btn border-2 border-navy/25 text-navy hover:border-navy;
+  }
+  .btn-line-light {
+    @apply btn border-2 border-white/30 text-white hover:border-white;
+  }
+  .h-section {
+    @apply text-[clamp(2.4rem,5.5vw,4rem)];
+  }
+  .link-u {
+    @apply font-semibold underline decoration-azul/40 decoration-2 underline-offset-4 transition-colors hover:decoration-azul;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
